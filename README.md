@@ -69,25 +69,25 @@ Talking to an AI by voice is the fastest way to give it rich context, but dictat
 ## Install
 
 ```bash
-git clone https://github.com/entpnomad/prompt-translator.git ~/.claude/skills/prompt-translator
+git clone https://github.com/entpnomad/prompt-translator.git ~/.claude/skills/translate
 ```
 
 Or for a specific project:
 
 ```bash
-git clone https://github.com/entpnomad/prompt-translator.git .claude/skills/prompt-translator
+git clone https://github.com/entpnomad/prompt-translator.git .claude/skills/translate
 ```
 
 To run it on every vague request without typing the command, add one line to your `CLAUDE.md` (or `AGENTS.md`):
 
 ```
-Vague or dictated request → translate it first with the prompt-translator skill (reads docs/GLOSSARY.md), then build.
+Vague or dictated request → translate it first with the translate skill (reads docs/GLOSSARY.md), then build.
 ```
 
 ## Use
 
 ```
-/prompt-translator the the login thing is kind of slow and and janky on phones
+/translate the the login thing is kind of slow and and janky on phones
 ```
 
 Or just talk; with the `CLAUDE.md` line it runs by itself. Start a glossary from [`examples/GLOSSARY.md`](examples/GLOSSARY.md).

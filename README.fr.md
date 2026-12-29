@@ -71,25 +71,25 @@ Parler à une IA de vive voix est le moyen le plus rapide de lui donner un conte
 ## Installation
 
 ```bash
-git clone https://github.com/entpnomad/prompt-translator.git ~/.claude/skills/prompt-translator
+git clone https://github.com/entpnomad/prompt-translator.git ~/.claude/skills/translate
 ```
 
 Ou pour un projet précis :
 
 ```bash
-git clone https://github.com/entpnomad/prompt-translator.git .claude/skills/prompt-translator
+git clone https://github.com/entpnomad/prompt-translator.git .claude/skills/translate
 ```
 
 Pour l'appliquer à chaque demande vague sans taper la commande, ajoute une ligne à ton `CLAUDE.md` (ou `AGENTS.md`) :
 
 ```
-Vague or dictated request → translate it first with the prompt-translator skill (reads docs/GLOSSARY.md), then build.
+Vague or dictated request → translate it first with the translate skill (reads docs/GLOSSARY.md), then build.
 ```
 
 ## Utilisation
 
 ```
-/prompt-translator the the login thing is kind of slow and and janky on phones
+/translate the the login thing is kind of slow and and janky on phones
 ```
 
 Ou parle, tout simplement ; avec la ligne dans `CLAUDE.md`, il se lance tout seul. Commence un glossaire à partir de [`examples/GLOSSARY.md`](examples/GLOSSARY.md).

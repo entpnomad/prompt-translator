@@ -71,25 +71,25 @@ Per Stimme mit einer KI zu sprechen ist der schnellste Weg, ihr reichen Kontext 
 ## Installation
 
 ```bash
-git clone https://github.com/entpnomad/prompt-translator.git ~/.claude/skills/prompt-translator
+git clone https://github.com/entpnomad/prompt-translator.git ~/.claude/skills/translate
 ```
 
 Oder für ein bestimmtes Projekt:
 
 ```bash
-git clone https://github.com/entpnomad/prompt-translator.git .claude/skills/prompt-translator
+git clone https://github.com/entpnomad/prompt-translator.git .claude/skills/translate
 ```
 
 Damit er bei jeder vagen Anfrage ohne Befehl läuft, füge eine Zeile in deine `CLAUDE.md` (oder `AGENTS.md`) ein:
 
 ```
-Vague or dictated request → translate it first with the prompt-translator skill (reads docs/GLOSSARY.md), then build.
+Vague or dictated request → translate it first with the translate skill (reads docs/GLOSSARY.md), then build.
 ```
 
 ## Verwendung
 
 ```
-/prompt-translator the the login thing is kind of slow and and janky on phones
+/translate the the login thing is kind of slow and and janky on phones
 ```
 
 Oder sprich einfach; mit der Zeile in der `CLAUDE.md` läuft er von selbst. Starte ein Glossar mit [`examples/GLOSSARY.md`](examples/GLOSSARY.md).

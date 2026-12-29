@@ -1,6 +1,6 @@
 ---
-name: prompt-translator
-description: Prompt translator. Turn a rambling, voice-dictated or vague request into a precise spec in the domain's own terms before acting. Use when the user runs /prompt-translator, or a request is vague or dictated ("make it look better", "feels slow", "people keep leaving", "the the thingy is broken").
+name: translate
+description: Prompt translator. Turn a rambling, voice-dictated or vague request into a precise spec in the domain's own terms before acting. Use when the user runs /translate, or a request is vague or dictated ("make it look better", "feels slow", "people keep leaving", "the the thingy is broken").
 ---
 
 # Prompt translator
